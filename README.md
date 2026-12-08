@@ -1,36 +1,29 @@
-# Hi, I'm Soofia Rahbar 
+# Hi, I'm Soofia Rahbar 👋
 
-🎓 Computer Engineering Student based in Istanbul, Türkiye
+🎓 Computer Engineering Student | AI & Software Development Enthusiast
 
-I'm currently building my skills in software development, artificial intelligence, and product development. My goal is to create impactful technology by combining engineering, AI, and user-centered thinking.
+I'm learning and building with Python, AI, and software development.  
+Interested in creating technology that combines engineering, product thinking, and user experience.
 
 ## 🌱 Currently Learning
 
 - Python
 - Data Structures & Algorithms
 - Git & GitHub
-- Software Development
+- Artificial Intelligence
 - UI/UX Design with Figma
-- Artificial Intelligence Fundamentals
 
 ## 🛠️ Tools
 
-- Python
-- Git
-- GitHub
-- Visual Studio Code
-- Jupyter Notebook
-- Figma
-- Canva
+Python • Git • GitHub • VS Code • Jupyter • Figma
 
 ## 🎯 Goals
 
-- Build real-world software projects
-- Strengthen my AI and software engineering skills
-- Create a strong GitHub portfolio
-- Contribute to open-source projects in the future
+- Build real-world projects
+- Grow as a software engineer
+- Develop AI-powered solutions
 
-## 📫 Connect with Me
+## 📫 Connect
 
-- LinkedIn: https://linkedin.com/in/soofiarahbar
+LinkedIn: https://linkedin.com/in/soofiarahbar
   
