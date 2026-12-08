@@ -1,4 +1,4 @@
-# Hi, I'm Soofia Rahbar 👋
+# Hi, I'm Soofia Rahbar 
 
 🎓 Computer Engineering Student based in Istanbul, Türkiye
 
