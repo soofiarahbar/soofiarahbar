@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Soofia Rahbar 👋
 
-<!--
-**soofiarahbar/soofiarahbar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student based in Istanbul, Türkiye
 
-Here are some ideas to get you started:
+I'm currently building my skills in software development, artificial intelligence, and product development. My goal is to create impactful technology by combining engineering, AI, and user-centered thinking.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+
+- Python
+- Data Structures & Algorithms
+- Git & GitHub
+- Software Development
+- UI/UX Design with Figma
+- Artificial Intelligence Fundamentals
+
+## 🛠️ Tools
+
+- Python
+- Git
+- GitHub
+- Visual Studio Code
+- Jupyter Notebook
+- Figma
+- Canva
+
+## 🎯 Goals
+
+- Build real-world software projects
+- Strengthen my AI and software engineering skills
+- Create a strong GitHub portfolio
+- Contribute to open-source projects in the future
+
+## 📫 Connect with Me
+
+- LinkedIn: https://linkedin.com/in/soofiarahbar
+- 
